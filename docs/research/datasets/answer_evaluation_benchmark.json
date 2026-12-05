@@ -1,0 +1,110 @@
+[
+  {
+    "id": "qa_01",
+    "question_type": "technical",
+    "job_role": "AI / Machine Learning Engineer",
+    "question": "How do you evaluate a binary classifier when classes are heavily imbalanced?",
+    "expected_concepts": "precision, recall, f1, roc-auc, pr-auc, class imbalance, cross-validation",
+    "answer": "First, accuracy is misleading on imbalanced datasets because predicting the majority class yields high accuracy. Therefore, I use precision, recall, F1-score, and Precision-Recall AUC with stratified k-fold cross-validation. For example, in a fraud detection project with 2% positives, applying class weights and threshold tuning improved recall by 18% while keeping precision acceptable.",
+    "human_score": 88.0
+  },
+  {
+    "id": "qa_02",
+    "question_type": "technical",
+    "job_role": "AI / Machine Learning Engineer",
+    "question": "How do you evaluate a binary classifier when classes are heavily imbalanced?",
+    "expected_concepts": "precision, recall, f1, roc-auc, pr-auc, class imbalance, cross-validation",
+    "answer": "I check accuracy and maybe confusion matrix.",
+    "human_score": 28.0
+  },
+  {
+    "id": "qa_03",
+    "question_type": "technical",
+    "job_role": "Backend Software Engineer",
+    "question": "How do you design secure JWT authentication and protect user data in a REST API?",
+    "expected_concepts": "password hashing, bcrypt, jwt, expiration, authorization, user isolation, validation",
+    "answer": "I hash passwords with bcrypt using per-user salts rather than storing plaintext. On login, the API issues a short-lived signed JWT token validated via FastAPI dependencies. Every resource query filters explicitly by current_user.id to guarantee tenant/user isolation, and inputs are validated with Pydantic schemas.",
+    "human_score": 85.0
+  },
+  {
+    "id": "qa_04",
+    "question_type": "technical",
+    "job_role": "Backend Software Engineer",
+    "question": "How do you design secure JWT authentication and protect user data in a REST API?",
+    "expected_concepts": "password hashing, bcrypt, jwt, expiration, authorization, user isolation, validation",
+    "answer": "We use tokens in headers and check passwords in the database.",
+    "human_score": 38.0
+  },
+  {
+    "id": "qa_05",
+    "question_type": "behavioral",
+    "job_role": "Full-Stack Developer",
+    "question": "Tell me about a challenging bug or outage you resolved using the STAR method.",
+    "expected_concepts": "situation, task, action, result, root cause, testing",
+    "answer": "Situation: During our graduation demo prep, PDF uploads timed out under concurrent requests. Task: My responsibility was to isolate the bottleneck before our milestone review. Action: I profiled the endpoint, moved heavy parsing off the event loop, added file size validation and unit tests. Result: Response latency dropped by 60% and all 20 integration tests passed.",
+    "human_score": 86.0
+  },
+  {
+    "id": "qa_06",
+    "question_type": "behavioral",
+    "job_role": "Full-Stack Developer",
+    "question": "Tell me about a challenging bug or outage you resolved using the STAR method.",
+    "expected_concepts": "situation, task, action, result, root cause, testing",
+    "answer": "My teammate and I had a bug in the backend once, we fixed it before submitting.",
+    "human_score": 30.0
+  },
+  {
+    "id": "qa_07",
+    "question_type": "technical",
+    "job_role": "Computer Vision Engineer",
+    "question": "What are the limitations of 2D webcam head-pose and gaze estimation in interview coaching?",
+    "expected_concepts": "2d camera, solvepnp, lighting, occlusion, limitations, cannot detect emotion or honesty",
+    "answer": "2D webcam estimation using MediaPipe landmarks and solvePnP depends heavily on lighting, camera angle, and occlusion such as glasses. Furthermore, head yaw or gaze direction only reflects framing and physical orientation; it cannot reliably infer honesty, confidence, or emotional states, so it must only be presented as a rough attention indicator.",
+    "human_score": 90.0
+  },
+  {
+    "id": "qa_08",
+    "question_type": "situational",
+    "job_role": "DevOps / MLOps Engineer",
+    "question": "A Dockerized API works locally but fails health checks in CI/CD. How do you diagnose it?",
+    "expected_concepts": "logs, environment variables, ports, dependencies, healthcheck, reproduction",
+    "answer": "First, I inspect container logs and exit codes in the GitHub Actions workflow. Next, I verify environment variables, database connection strings, and exposed ports in Dockerfile and docker-compose.yml. Finally, I reproduce the build locally with the exact CI image and add automated smoke tests.",
+    "human_score": 80.0
+  },
+  {
+    "id": "qa_09",
+    "question_type": "technical",
+    "job_role": "NLP & LLM Engineer",
+    "question": "How do you prevent hallucinations when extracting structured data from resumes with an LLM?",
+    "expected_concepts": "grounding, json schema, verification, substring check, fallback, temperature",
+    "answer": "I enforce low temperature, structured JSON output schemas, and explicit system instructions not to invent facts. Additionally, post-processing verifies that extracted skills and certifications match substrings in the source CV text, falling back to deterministic NLP rules if verification fails.",
+    "human_score": 87.0
+  },
+  {
+    "id": "qa_10",
+    "question_type": "hr",
+    "job_role": "Data Scientist",
+    "question": "Why are you interested in this Data Scientist role and how would you contribute in 90 days?",
+    "expected_concepts": "motivation, alignment, 90-day plan, business impact, experimentation",
+    "answer": "I enjoy turning messy datasets into measurable product decisions. In my first 90 days, I would learn the data schema, establish clean evaluation baselines for existing models, and partner with product teams on A/B testing.",
+    "human_score": 74.0
+  },
+  {
+    "id": "qa_11",
+    "question_type": "technical",
+    "job_role": "Backend Software Engineer",
+    "question": "Explain database indexing trade-offs in PostgreSQL for write-heavy workloads.",
+    "expected_concepts": "b-tree, index, write amplification, insert latency, storage overhead, query planner",
+    "answer": "I really enjoy working in teams and learning new technologies every day. Whenever our university group had a meeting, we collaborated across sprints, organized tasks on boards, presented slides cleanly, and supported each other to deliver the final project on schedule with great communication.",
+    "human_score": 18.0
+  },
+  {
+    "id": "qa_12",
+    "question_type": "technical",
+    "job_role": "AI / Machine Learning Engineer",
+    "question": "How do you prevent data leakage during feature scaling and cross-validation?",
+    "expected_concepts": "pipeline, fit on train only, transform validation, k-fold, leakage, scaler",
+    "answer": "Machine learning is transforming every industry from healthcare to finance and self-driving cars. Many companies invest heavily in cloud GPUs and big data lakes because artificial intelligence has become very popular in recent years among students and researchers worldwide.",
+    "human_score": 15.0
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "cv_extraction_evaluation": {
+    "num_samples": 8,
+    "nlp_taxonomy_extractor": {
+      "micro_precision": 0.9872,
+      "micro_recall": 1.0,
+      "micro_f1": 0.9935,
+      "tp": 77,
+      "fp": 1,
+      "fn": 0
+    },
+    "naive_substring_baseline": {
+      "micro_precision": 0.4444,
+      "micro_recall": 0.2078,
+      "micro_f1": 0.2832
+    },
+    "per_sample": [
+      {
+        "id": "cv_01",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": "cv_02",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": "cv_03",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": "cv_04",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": "cv_05",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": "cv_06",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": "cv_07",
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9474
+      },
+      {
+        "id": "cv_08",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ]
+  },
+  "answer_evaluation_alignment": {
+    "num_samples": 12,
+    "rubric_evaluator": {
+      "mae": 17.73,
+      "rmse": 21.16,
+      "pearson_r": 0.7904,
+      "spearman_rho": 0.7972
+    },
+    "word_count_baseline": {
+      "mae": 18.62,
+      "pearson_r": 0.6238
+    }
+  },
+  "question_generation_diversity": {
+    "english": {
+      "count": 6,
+      "unique_questions": 6,
+      "type_token_ratio": 0.6125,
+      "cv_grounded_rate": 0.8333
+    },
+    "arabic": {
+      "count": 6,
+      "unique_questions": 6,
+      "type_token_ratio": 0.7519,
+      "cv_grounded_rate": 0.8333
+    }
+  },
+  "speech_and_cv_sanity_checks": {
+    "speech_fluency_separation": {
+      "fluent_wpm": 130.9,
+      "fluent_score": 95.0,
+      "disfluent_fillers": 6,
+      "disfluent_score": 32.5
+    },
+    "cv_negative_control_blank_frames": {
+      "frames_analyzed": 5,
+      "false_positive_face_ratio": 0.0,
+      "cv_engine": "mediapipe-facemesh"
+    }
+  }
+}

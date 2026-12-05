@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cv_01",
+    "role": "ai-ml-engineer",
+    "text": "Laila Mansour\nlaila.mansour@example.edu\nSummary\nAI graduate specializing in NLP and computer vision.\nEducation\nB.Sc. in Artificial Intelligence, 2026\nTechnical Skills\nPython, PyTorch, Scikit-learn, Hugging Face, Transformers, OpenCV, Docker, Git, SQL\nProjects\nArabic Sentiment Classifier: Fine-tuned Transformers model achieving 89% F1.",
+    "ground_truth_skills": ["Python", "PyTorch", "Scikit-learn", "Hugging Face", "Transformers", "OpenCV", "Docker", "Git", "SQL", "NLP", "Computer Vision"]
+  },
+  {
+    "id": "cv_02",
+    "role": "backend-developer",
+    "text": "Omar Al-Harbi\nomar.harbi@example.com\nExperience\nBackend Developer Intern (2025)\n- Built REST API endpoints with FastAPI and PostgreSQL.\n- Wrote unit tests using Pytest and containerized services with Docker.\nSkills\nPython, FastAPI, PostgreSQL, SQL, REST API, Docker, Git, Pytest, Redis",
+    "ground_truth_skills": ["Python", "FastAPI", "PostgreSQL", "SQL", "REST API", "Docker", "Git", "Pytest", "Redis"]
+  },
+  {
+    "id": "cv_03",
+    "role": "frontend-developer",
+    "text": "Nadia Youssef\nnadia.y@example.com\nSkills\nReact, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite, Framer Motion, Vitest, Git\nProjects\nSaaS Analytics Dashboard built with React, TypeScript, and Tailwind CSS.",
+    "ground_truth_skills": ["React", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Vite", "Framer Motion", "Vitest", "Git"]
+  },
+  {
+    "id": "cv_04",
+    "role": "computer-vision-engineer",
+    "text": "Tariq Zaki\ntariq.z@example.edu\nSkills\nPython, OpenCV, MediaPipe, PyTorch, Deep Learning, NumPy, ONNX, Docker\nProjects\nReal-time Gaze & Pose Tracker using OpenCV and MediaPipe.",
+    "ground_truth_skills": ["Python", "OpenCV", "MediaPipe", "PyTorch", "Deep Learning", "NumPy", "ONNX", "Docker"]
+  },
+  {
+    "id": "cv_05",
+    "role": "data-scientist",
+    "text": "Hana Ibrahim\nhana.i@example.com\nEducation\nB.Sc. Data Science, 2025\nSkills\nPython, Pandas, NumPy, SciPy, Scikit-learn, SQL, Statistics, Data Visualization, A/B Testing",
+    "ground_truth_skills": ["Python", "Pandas", "NumPy", "SciPy", "Scikit-learn", "SQL", "Statistics", "Data Visualization", "A/B Testing"]
+  },
+  {
+    "id": "cv_06",
+    "role": "devops-engineer",
+    "text": "Ziad Kareem\nziad.k@example.com\nSkills\nDocker, Kubernetes, Linux, Bash, Git, GitHub Actions, CI/CD, AWS, Terraform, Nginx, Python",
+    "ground_truth_skills": ["Docker", "Kubernetes", "Linux", "Bash", "Git", "GitHub Actions", "CI/CD", "AWS", "Terraform", "Nginx", "Python"]
+  },
+  {
+    "id": "cv_07",
+    "role": "nlp-engineer",
+    "text": "Mariam Adel\nmariam.adel@example.edu\nSkills\nPython, NLP, spaCy, NLTK, Sentence Transformers, LLM, RAG, FastAPI, PostgreSQL\nExperience\nResearch Assistant: Built RAG pipeline with Sentence Transformers and FastAPI.",
+    "ground_truth_skills": ["Python", "NLP", "spaCy", "NLTK", "Sentence Transformers", "LLM", "RAG", "FastAPI", "PostgreSQL"]
+  },
+  {
+    "id": "cv_08",
+    "role": "full-stack-developer",
+    "text": "Youssef Nabil\nyoussef@example.com\nSkills\nReact, TypeScript, Node.js, Express, MongoDB, PostgreSQL, Docker, Git, REST API, GraphQL",
+    "ground_truth_skills": ["React", "TypeScript", "Node.js", "Express", "MongoDB", "PostgreSQL", "Docker", "Git", "REST API", "GraphQL"]
+  }
+]
